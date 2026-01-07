@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Oferta Oficial — Berzeo</title>
+
+  <meta name="description" content="Consulta precio y disponibilidad del producto Berzeo en el sitio oficial. Oferta por tiempo limitado." />
+
+  <style>
+    :root{
+      --blue-main:#87d3d2;
+      --blue-deep:#4aa9b5;
+      --blue-soft:#eafafa;
+      --green:#16a34a;
+      --green2:#15803d;
+      --text:#0f172a;
+      --muted:#334155;
+      --radius:20px;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      color:var(--text);
+      background:#87d3d2;
+    }
+
+    /* BACKGROUND IMAGE LAYER */
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:url("https://feleo.net/content/Lt3zDOSQWd4xfSj/img/order__people_desktop.png")
+                 center / cover no-repeat;
+      opacity:0.18;              /* controls visibility */
+      z-index:-3;
+    }
+
+    /* BLUE GRADIENT LAYER */
+    body::after{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:
+        radial-gradient(
+          800px 420px at 50% 30%,
+          var(--blue-soft),
+          transparent 65%
+        ),
+        linear-gradient(
+          180deg,
+          var(--blue-main),
+          var(--blue-deep)
+        );
+      opacity:0.92;
+      z-index:-2;
+    }
+
+    .overlay{
+      min-height:100vh;
+    }
+
+    .wrap{max-width:1100px; margin:0 auto; padding:16px}
+
+    /* Top bar */
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:10;
+      background:rgba(255,255,255,.45);
+      backdrop-filter: blur(12px);
+      border-bottom:1px solid rgba(0,0,0,.08);
+    }
+
+    .topbar .wrap{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .brand{
+      font-weight:900;
+      font-size:15px;
+    }
+
+    .deal{
+      font-size:12px;
+      color:#065f46;
+      font-weight:800;
+    }
+
+    header{
+      text-align:center;
+      padding:36px 0 14px;
+    }
+
+    h1{
+      font-size:clamp(28px,6vw,48px);
+      margin:0 0 8px;
+    }
+
+    header p{
+      color:var(--muted);
+      font-size:14px;
+      margin:0;
+    }
+
+    /* Trust tabs */
+    .trust-tabs{
+      margin:28px auto 18px;
+      max-width:680px;
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+    }
+
+    @media(max-width:800px){
+      .trust-tabs{grid-template-columns:1fr}
+    }
+
+    .trust-tab{
+      background:rgba(255,255,255,.65);
+      border-radius:16px;
+      padding:16px;
+      display:flex;
+      gap:12px;
+      text-align:left;
+      box-shadow:0 12px 30px rgba(0,0,0,.15);
+    }
+
+    .trust-tab .icon{font-size:22px}
+
+    .trust-tab strong{
+      font-size:14px;
+      color:#0369a1;
+    }
+
+    .trust-tab p{
+      margin:4px 0 0;
+      font-size:12.5px;
+      color:#334155;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:1fr 420px;
+      gap:26px;
+      align-items:center;
+      margin-top:28px;
+    }
+
+    @media(max-width:900px){
+      .grid{grid-template-columns:1fr}
+    }
+
+    .product img{
+      max-width:260px;
+      border-radius:18px;
+      filter: drop-shadow(0 30px 50px rgba(0,0,0,.35));
+    }
+
+    .offer{
+      background:rgba(255,255,255,.7);
+      border-radius:var(--radius);
+      padding:22px;
+      box-shadow:0 22px 60px rgba(0,0,0,.25);
+    }
+
+    .price-old{
+      text-decoration:line-through;
+      color:#475569;
+      font-weight:700;
+    }
+
+    .price-new{
+      font-size:30px;
+      font-weight:900;
+      color:#065f46;
+      margin:6px 0 16px;
+    }
+
+    .cta{
+      display:block;
+      background:linear-gradient(180deg,var(--green),var(--green2));
+      color:#ecfdf5;
+      padding:18px;
+      border-radius:16px;
+      font-weight:900;
+      text-decoration:none;
+      text-transform:uppercase;
+      box-shadow:0 18px 40px rgba(22,163,74,.45);
+    }
+
+    footer{
+      text-align:center;
+      padding:42px 0;
+      font-size:12px;
+      opacity:.8;
+    }
+  </style>
+</head>
+
+<body>
+<div class="overlay">
+
+  <div class="topbar">
+    <div class="wrap">
+      <div class="brand">Oferta Oficial</div>
+      <div class="deal">Promoción activa</div>
+    </div>
+  </div>
+
+  <header>
+    <div class="wrap">
+      <h1>Berzeo — Oferta oficial</h1>
+      <p>Alta demanda · Precio promocional · Acceso seguro</p>
+
+      <div class="trust-tabs">
+        <div class="trust-tab">⚡ Pedido rápido — Acceso directo al sitio oficial</div>
+        <div class="trust-tab">💵 Precio promocional — Tiempo limitado</div>
+        <div class="trust-tab">🛡️ Conexión protegida — Proveedor oficial</div>
+      </div>
+
+      <div class="grid">
+        <div class="product">
+          <img src="https://publielectoral.lat/assets/images/berzeo.webp" alt="Berzeo">
+        </div>
+
+        <div class="offer">
+          <div class="price-old">Precio normal: 1180 Pesos</div>
+          <div class="price-new">Hoy: 590 Pesos</div>
+
+          <a class="cta"
+             href="https://uh8f8d208auh.axdsz.pro/?rid=-7EBNQCgQAAHAHXQYABgEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx"
+             target="_blank"
+             rel="noopener noreferrer nofollow">
+            Ir al sitio oficial
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <footer>
+    © <span id="y"></span> — Todos los derechos reservados.
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
